@@ -1,5 +1,9 @@
 Welcome to the DiGraph wiki!
 
+## about graph:
+Graph is a collection of points and lines that connect pairs of points. The points are called Vertices and the lines called edges.
+we implemented a weighted directed graph this is graph that when there is meaning in the direction of a directed edge - it exits from one node and enters another node.
+
 This project is the fourth and final project to create a weighted graph.
 In the other three projects we wrote in JAVA and even created a Pokemon game by using the graph.
 this project we write in the Python programming language.
@@ -20,3 +24,15 @@ In this class there is edges size, mode counter (mc) and graph, I used hash map 
 * get_all_v- returns a dictionary of all the nodes in the Graph, each node is represented using a pair (node_id, node_data).
 * all_in_edges_of_node- returns a dictionary of all nodes connected to (to) node_id.
 * all_out_edges_of_node- returns a dictionary of all nodes connected from node_id.
+
+## GraphAlgo
+In this class there are algorithms that we used to the graph,
+* Is connected- I used algorithms to check if all nodes in graph are connected for that I used Tarjan(strongly connected components) algorithm and Dfs (depth first search) algorithm
+** Tarjan -Tarjan strongly connected components is an algorithm in graph theory for finding the strongly connected components (SCCs) of a directed graph.
+** Depth-first search (DFS) is an algorithm for traversing or searching tree or graph data structures in our case is graph. the dfs algorithm checks the node on which it was activated, and then runs itself recursively on each of the nodes linked to the node to which it was activated, if it has not yet visited them, In order to remember which nodes the algorithm has already visited I used stack to put all the visited nodes.
+* Shortest path- I used algorithm to check the shortest path between 2 nodes in graph,
+**dijkstra is algorithm that we maintain two sets one set contains vertices included in shortest path tree, other set includes vertices not yet included in shortest path tree At every step of the algorithm, we find a vertex which is in the other set (set of not yet included) and has a minimum distance from the source. my implementation requires Priority Queue to access in distance order.
+
+more function in this class:
+*load_from_json- Loads a graph from a json file.
+*save_to_json- Saves the graph in JSON format to a file.
