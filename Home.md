@@ -36,3 +36,7 @@ In this class there are algorithms that we used to the graph,
 more function in this class:
 * load_from_json- Loads a graph from a json file.
 * save_to_json- Saves the graph in JSON format to a file.
+# test an Comparisons
+we used UnitTesting to creats 2 test classes:
+* TestDiGraph
+* TestAlgoGraph 
