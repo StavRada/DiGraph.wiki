@@ -31,8 +31,8 @@ In this class there are algorithms that we used to the graph,
 ** Tarjan -Tarjan strongly connected components is an algorithm in graph theory for finding the strongly connected components (SCCs) of a directed graph.
 ** Depth-first search (DFS) is an algorithm for traversing or searching tree or graph data structures in our case is graph. the dfs algorithm checks the node on which it was activated, and then runs itself recursively on each of the nodes linked to the node to which it was activated, if it has not yet visited them, In order to remember which nodes the algorithm has already visited I used stack to put all the visited nodes.
 * Shortest path- I used algorithm to check the shortest path between 2 nodes in graph,
-**dijkstra is algorithm that we maintain two sets one set contains vertices included in shortest path tree, other set includes vertices not yet included in shortest path tree At every step of the algorithm, we find a vertex which is in the other set (set of not yet included) and has a minimum distance from the source. my implementation requires Priority Queue to access in distance order.
+** dijkstra is algorithm that we maintain two sets one set contains vertices included in shortest path tree, other set includes vertices not yet included in shortest path tree At every step of the algorithm, we find a vertex which is in the other set (set of not yet included) and has a minimum distance from the source. my implementation requires Priority Queue to access in distance order.
 
 more function in this class:
-*load_from_json- Loads a graph from a json file.
-*save_to_json- Saves the graph in JSON format to a file.
+* load_from_json- Loads a graph from a json file.
+* save_to_json- Saves the graph in JSON format to a file.
