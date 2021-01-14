@@ -40,3 +40,5 @@ more function in this class:
 we used UnitTesting to creats 2 test classes:
 * TestDiGraph
 * TestAlgoGraph 
+# time compares
+![mygraph](https://user-images.githubusercontent.com/74466654/104585184-59eb9480-566c-11eb-94ce-41ef4b716265.png)
