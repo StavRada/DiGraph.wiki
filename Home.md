@@ -1,4 +1,5 @@
 Welcome to the DiGraph wiki!
+![286cb380-8657-11e9-90c9-d48f47432160](https://user-images.githubusercontent.com/74466654/104622118-8538a880-5699-11eb-9365-7c24746bdad6.png)
 
 ## about graph:
 Graph is a collection of points and lines that connect pairs of points. The points are called Vertices and the lines called edges.
