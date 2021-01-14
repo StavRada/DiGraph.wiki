@@ -41,6 +41,7 @@ we used UnitTesting to creats 2 test classes:
 * TestDiGraph
 * TestAlgoGraph 
 # time compares
+The following graphs shows the differences between same methods running on 2 environments: Python and Java.
 ![mygraph](https://user-images.githubusercontent.com/74466654/104585184-59eb9480-566c-11eb-94ce-41ef4b716265.png)
 ![networkx](https://user-images.githubusercontent.com/74466654/104585442-ac2cb580-566c-11eb-8d00-9c41442ef959.png)
 ![2021-01-14](https://user-images.githubusercontent.com/74466654/104619366-769cc200-5696-11eb-9419-bd1602586840.png)
